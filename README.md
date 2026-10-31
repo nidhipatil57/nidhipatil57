@@ -118,7 +118,6 @@ I have participated in 15+ hackathons. I have been a finalist in a hackathon and
 
 <br>
 
-<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=nidhipatil57&theme=github_dark_dimmed&hide_border=true" />
 
 </div>
 

@@ -108,20 +108,6 @@ I have participated in 15+ hackathons. I have been a finalist in a hackathon and
 - 🧠 **Problem Solving** — Actively strengthening Data Structures & Algorithms through coding practice.
 
 ---
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=nidhipatil57&theme=github_dark_dimmed&hide_border=false&include_all_commits=false&count_private=false" height="160"/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nidhipatil57&theme=github_dark_dimmed&hide_border=false&include_all_commits=false&count_private=false&layout=compact" height="160"/>
-
-<br>
-
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 

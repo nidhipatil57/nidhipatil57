@@ -23,7 +23,7 @@ I enjoy building projects, participating in hackathons, and solving real-world p
 
 I have participated in 15+ hackathons. I have been a finalist in a hackathon and a semi finalist in a National Level Hackathon.
 
-- 🌱 **Currently Learning:** Java, Data Structures & Algorithms, Web Development, RAG Systems, Artificial Intelligence & Machine Learning
+- 🌱 **Currently Learning:** Java, Data Structures & Algorithms, Web Development, RAG Systems, Artificial Intelligence & Machine Learning, Agentic AI
 - 🚀 **Interested In:** Software Development, AI Applications, Data Science, Open Source
 
 ---

@@ -73,7 +73,7 @@ I have participated in 15+ hackathons. I have been a finalist in a hackathon and
 <tr>
 <td><b>🌟 <a href="https://github.com/nidhipatil57/Nexora">Nexora</a></b></td>
 <td>An AI-powered Tech Assistant that decodes your technical potential, designs your elite roadmap, and guides you toward the top 1% of the industry.</td>
-<td align="center"><a href="https://nexora-phi-umber.vercel.app/"><b>↗</b></a></td>
+<td align="center"><a href="[https://nexora-phi-umber.vercel.app/](https://nexora1-psi-two.vercel.app/)"><b>↗</b></a></td>
 </tr>
 
 <tr>
